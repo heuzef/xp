@@ -1,2 +1,3 @@
 xp/public/
-xp/themes/
+xp/resources/
+xp/.hugo_build.lock

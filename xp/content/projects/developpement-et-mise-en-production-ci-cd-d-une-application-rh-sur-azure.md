@@ -1,15 +1,11 @@
 ---
 title: 'Développement et mise en production CI/CD d''une application RH sur Azure'
 summary: "Une application conteneurisée de questionnaires techniques développée en Python, déployée sur Azure avec une consomation à la demande"
-featured: false
 date: '2026-08-27T00:00:00+02:00'
 draft: false
 slug: app-rh-ctn-azure
 tags: ["python", "streamlit", "postgresql", "sqlalchemy", "docker", "azure", "ci-cd", "devops", "cloud", "rh", "ia", "securite", "conteneurisation", "docker", "finops"]
-cover: "images/app-rh-ctn-azure.png"
-link: "https://azure.microsoft.com"
-status: "completed" # Options: completed, in_progress, planning
-mermaid: true # charts
+featureimage: "images/app-rh-ctn-azure.png"
 ---
 ## Contexte
 
@@ -37,7 +33,7 @@ L'application couvre tout le cycle de vie de l'évaluation des candidats :
 
 L'application ne sert que ponctuellement, lors des sessions de recrutement. Plutôt que de payer une infrastructure allumée en permanence, la mise en production repose sur un principe simple : **l'application est éteinte par défaut, se démarre à la demande et s'éteint toute seule**.
 
-```mermaid
+{{< mermaid >}}
 flowchart TB
     subgraph P1["1 - Développement CI/CD"]
         direction LR
@@ -58,7 +54,7 @@ flowchart TB
     ACR -.->|Dernière version| APP
     APP -.-> P3
     P3 --> FIN
-```
+{{< /mermaid >}}
 
 Concrètement, un  workflow **Logic App** joue le rôle d'automate de démarrage : déclenché par une requête HTTP qui précise une durée, il vérifie la durée demandée, refuse le démarrage si une session tourne déjà, allume la Container App, renvoie immédiatement l'URL et l'heure d'expiration à l'appelant, puis éteint l'application à l'échéance.
 

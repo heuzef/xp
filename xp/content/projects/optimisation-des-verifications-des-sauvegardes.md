@@ -1,14 +1,11 @@
 ---
 title: 'Optimisation des vérifications des sauvegardes'
 summary: "Projet de fin d'études GMSI (CESI) : analyse fonctionnelle et recherche de solution pour automatiser la vérification humaine des sauvegardes"
-featured: false
 date: '2015-06-01T00:00:00+02:00'
 draft: false
 slug: optimisation-des-verifications-des-sauvegardes
 tags: ["pfe", "cesi", "sauvegarde", "backuppc", "perl", "open-source", "analyse-fonctionnelle", "cahier-des-charges", "glpi", "zabbix", "gestion-de-projet"]
-cover: "images/pfe-verification-sauvegardes.png"
-link: "/files/HEUZEFlorentPFEgmsi36.pdf"
-status: "completed" # Options: completed, in_progress, planning
+featureimage: "images/pfe-verification-sauvegardes.png"
 ---
 ## Contexte
 
@@ -37,3 +34,5 @@ L'analyse a désigné le développement d'une **extension BackupPC en Perl**, av
 
 * [Télécharger le dossier complet du PFE (PDF)](/files/HEUZEFlorentPFEgmsi36.pdf)
 * [La Pull Request sur GitHub](https://github.com/backuppc/backuppc/pull/419)
+
+{{< button href="/files/HEUZEFlorentPFEgmsi36.pdf" icon="download" >}}Télécharger le rapport (PDF){{< /button >}}

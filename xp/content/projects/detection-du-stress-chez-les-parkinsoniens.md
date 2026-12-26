@@ -1,14 +1,11 @@
 ---
 title: 'Datathon 2025'
 summary: "Détection du stress chez les Parkinsoniens"
-featured: false
 date: '2025-04-06T00:00:00+02:00'
 draft: false
 slug: datathon-2025
 tags: ["datascience", "opencv", "python", "computer-vision", "sante", "hackathon", "management", "data-product-management"]
-cover: "images/datathon-2025.jpg"
-link: "https://datathon.fr"
-status: "completed" # Options: completed, in_progress, planning
+featureimage: "images/datathon-2025.jpg"
 ---
 ## Contexte
 
@@ -31,3 +28,5 @@ La force de ce projet réside dans la complémentarité de l'équipe, réunissan
 * **Jürgens TYLL** — Data Scientist
 * **Léo MEILLIER** — Étudiant
 * **Lou-Anne VAULOT** — Étudiante
+
+{{< button href="https://datathon.fr" icon="link" target="_blank" rel="noopener" >}}Lien du projet{{< /button >}}

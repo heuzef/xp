@@ -4,8 +4,10 @@
 #   nix-shell                 # fetch the theme if needed, then start `hugo server`
 #   nix-shell --run "hugo --source xp"   # one-off build, no server
 #
-# The hugo-narrow theme ships a precompiled Tailwind stylesheet
-# (assets/css/compiled.css), so Node/Tailwind are not needed to build.
+# Theme: Blowfish (git submodule in xp/themes/blowfish).
+# https://blowfish.page/fr
+# It requires Hugo extended >= 0.170.0 and ships a precompiled Tailwind stylesheet
+# (assets/css/compiled/main.css), so Node/Tailwind are not needed to build.
 { pkgs ? import <nixpkgs> { } }:
 
 pkgs.mkShell {
@@ -18,9 +20,9 @@ pkgs.mkShell {
     repo_root="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
 
     # The theme is a git submodule: fetch it on a fresh clone.
-    if [ ! -e "$repo_root/xp/themes/hugo-narrow/theme.toml" ]; then
-      echo "Fetching the hugo-narrow theme submodule..."
-      git -C "$repo_root" submodule update --init --recursive
+    if [ ! -e "$repo_root/xp/themes/blowfish/theme.toml" ]; then
+      echo "Fetching the Blowfish theme submodule..."
+      git -C "$repo_root" submodule update --init --recursive xp/themes/blowfish
     fi
 
     echo "Hugo $(hugo version | awk '{print $2}')"

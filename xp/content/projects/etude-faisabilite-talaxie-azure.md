@@ -1,14 +1,11 @@
 ---
 title: 'Étude de faisabilité EAI-MES : Talaxie vs Azure'
 summary: "Étude de faisabilité comparant deux alternatives à Talend pour la refonte des flux d'intégration EAI entre MES et ERP : Talaxie Open Studio et une architecture cloud-native sur Microsoft Azure"
-featured: true
 date: '2026-05-05T00:00:00+02:00'
 draft: false
 slug: etude-faisabilite-talaxie-azure
 tags: ["azure", "etl", "eai", "esb", "python", "poc", "cloud", "integration-de-donnees", "postgresql", "docker", "containers", "architecture", "talend", "devops"]
-cover: "images/etude-faisabilite-talaxie-azure.png"
-link: ""
-status: "completed" # Options: completed, in_progress, planning
+featureimage: "images/etude-faisabilite-talaxie-azure.png"
 ---
 ## Contexte
 
