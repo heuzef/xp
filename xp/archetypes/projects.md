@@ -1,14 +1,14 @@
 ---
 title: '{{ replace .File.ContentBaseName "-" " " | title }}'
-description: "Project description"
 summary: "Project summary"
-featured: false
 date: '{{ .Date }}'
 draft: false
-slug: '{{ replace .File.ContentBaseName "-" " " | title }}'
+slug: '{{ .File.ContentBaseName }}'
 tags: ["tags 1", "tags 2"]
-cover: ""
-link: "https://heuzef.com"
-status: "in_progress" # Options: completed, in_progress, planning
-mermaid: true # charts
+featureimage: "images/{{ .File.ContentBaseName }}.png" # file in xp/assets/images/
 ---
+## Contexte
+
+<!-- Blowfish shortcodes: "mermaid" for diagrams, "youtubeLite" for videos. See https://blowfish.page/docs/shortcodes/ -->
+
+{{< button href="https://heuzef.com" icon="link" target="_blank" rel="noopener" >}}Lien du projet{{< /button >}}

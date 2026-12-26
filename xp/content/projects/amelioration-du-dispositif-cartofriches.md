@@ -1,14 +1,11 @@
 ---
 title: 'Amélioration du dispositif Cartofriches'
 summary: "Création d'un service d'accompagnement au lancement de projet depuis le dispositif Cartofriches"
-featured: true
 date: '2026-02-01T00:00:00+02:00'
 draft: false
 slug: profil-cartofriches
 tags: ["data-product-management", "methodes-agiles", "analyse-de-donnees", "analyse-des-besoins", "datascience", "service-public", "friches", "sig"]
-cover: "images/profil-cartofriches.png"
-link: "https://github.com/heuzef/cartofriches/tree/PROFIL/profil"
-status: "completed" # Options: completed, in_progress, planning
+featureimage: "images/profil-cartofriches.png"
 ---
 ## Contexte
 
@@ -40,3 +37,5 @@ L’IA s’accélère à une vitesse fulgurante, le fossé entre les fantasmes q
 En nous immergeant dans les complexités opérationnelles de Cartofriches, notre projet a eu pour but de combler ce fossé, démontrant comment le traitement pratique de la donnée peut véritablement transformer les services publics, passant de la théorie à une réalité concrète.
 
 * [Lire l'article complet ...](https://heuzef.com/notes/innover-par-le-traitement-de-la-donnee-pour-le-service-public)
+
+{{< button href="https://github.com/heuzef/cartofriches/tree/PROFIL/profil" icon="github" target="_blank" rel="noopener" >}}Voir le code sur GitHub{{< /button >}}

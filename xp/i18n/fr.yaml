@@ -1,0 +1,6 @@
+# Site-level overrides of the Blowfish French strings (merged key by key).
+shortcode:
+  recent_articles: "Projets récents"
+
+recent:
+  show_more: "Voir tous les projets"

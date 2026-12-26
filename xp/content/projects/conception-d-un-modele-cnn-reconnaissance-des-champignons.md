@@ -1,14 +1,11 @@
 ---
 title: 'Champi-CNN'
 summary: "Conception d’un modèle CNN pour la reconnaissance des champignons"
-featured: false
 date: '2024-11-01T00:00:00+02:00'
 draft: false
 slug: champi-cnn
 tags: ["datascience", "cnn", "deep-learning", "keras", "python", "opencv", "scraping", "webinaire"]
-cover: "images/champi-cnn.jpg"
-link: "https://github.com/heuzef/champi_cnn"
-status: "completed" # Options: completed, in_progress, planning
+featureimage: "images/champi-cnn.jpg"
 ---
 ## Contexte
 
@@ -22,8 +19,10 @@ En utilisant des bibliothèques telles que Keras et OpenCV, nous avons été cap
 
 L'intégralité du projet a été présenté lors d'un webinaire organisé par l'école Liora, où j'ai partagé les étapes de réalisation, les défis rencontrés et les résultats obtenus.
 
-> [https://www.youtube.com/live/oRQVMk-P8m4?si=TXQmSGEpBpgfRkOJ](https://www.youtube.com/live/oRQVMk-P8m4?si=TXQmSGEpBpgfRkOJ)
+{{< youtubeLite id="oRQVMk-P8m4" label="Webinaire de présentation du projet" >}}
 
 ## Rapport de projet
 
 [Un rapport détaillé du projet est disponible sur GitHub](https://github.com/heuzef/champi_cnn/blob/main/reports/champi_cnn_report.pdf), couvrant toutes les étapes du projet, de la collecte des données à l'évaluation des modèles.
+
+{{< button href="https://github.com/heuzef/champi_cnn" icon="github" target="_blank" rel="noopener" >}}Voir le code sur GitHub{{< /button >}}

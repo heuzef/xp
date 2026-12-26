@@ -4,49 +4,50 @@ This is a simple gallery of my projects.
 
 > https://xp.heuzef.com
 
-## Install Hugo-Narrow theme
+## Install Blowfish theme
+
+The theme is a git submodule. On a fresh clone:
 
 ```sh
-git submodule add https://github.com/tom2almighty/hugo-narrow.git xp/themes/hugo-narrow
+git submodule update --init --recursive xp/themes/blowfish
+```
+
+It was added with:
+
+```sh
+git submodule add -b main https://github.com/nunocoracao/blowfish.git xp/themes/blowfish
+```
+
+## Preview locally (NixOS)
+
+```sh
+nix-shell   # fetches the theme if needed, then runs `hugo server` on http://localhost:1313
 ```
 
 ## Create a new project
 
 ```sh
-# https://hugo-narrow-docs.vercel.app/docs/archetypes/#create-a-new-project
-hugo new content projects/my-super-project.md
+hugo new content projects/my-super-project.md --source xp
 git add --all ; git commit -m "Create new project" ; git push
 ```
 
-## Update Hugo-Narrow theme
+## Update Blowfish theme
 
 The theme is included as a git submodule. Updating it through automation can break the site (breaking changes, untested rendering, etc.), so it's preferable to update it manually and check the result locally before publishing:
 
 ```sh
-# Go into the theme folder and backup-it
-cd xp/themes/
-cp -vr hugo-narrow hugo-narrow.bak
+# Fetch the latest version of the theme (branch main)
+git submodule update --remote --merge xp/themes/blowfish
 
-# Fetch and switch to the latest version of the theme
-cd hugo-narrow
-git fetch origin
-git checkout main
-git pull origin main
-
-# Go back to the project root, build the site locally and check that nothing is broken
-cd ../../
-hugo server
+# Build the site locally and check that nothing is broken
+# (the site overrides xp/layouts/partials/recent-articles/main.html: compare it with the theme's)
+nix-shell
 
 # If everything looks good, commit the new theme version
-cd ..
-git add xp/themes/hugo-narrow
-git commit -m "Update Hugo-Narrow theme"
+git add xp/themes/blowfish
+git commit -m "Update Blowfish theme"
 git push
 
-# If not, revert to the backup
-cd xp/themes/
-rm -fr hugo-narrow
-mv hugo-narrow.bak/ hugo-narrow
-cd ../../
-hugo server
+# If not, go back to the theme version recorded in the repository
+git submodule update --init xp/themes/blowfish
 ```

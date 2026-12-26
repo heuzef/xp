@@ -1,3 +1,4 @@
-[submodule "xp/themes/hugo-narrow"]
-	path = xp/themes/hugo-narrow
-	url = https://github.com/tom2almighty/hugo-narrow.git
+[submodule "xp/themes/blowfish"]
+	path = xp/themes/blowfish
+	url = https://github.com/nunocoracao/blowfish.git
+	branch = main

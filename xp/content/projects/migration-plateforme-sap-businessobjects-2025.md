@@ -1,15 +1,11 @@
 ---
 title: 'Migration d''une plateforme décisionnelle vers SAP BusinessObjects 2025'
 summary: "Installation, dimensionnement, sécurisation et personnalisation d'une nouvelle plateforme SAP BusinessObjects BI 2025, réalisées en mission de conseil pour remplacer une plateforme SAP 4.3 en production, jusqu'à sa mise en production et son raccordement à une base MongoDB."
-featured: true
 date: '2026-11-01T00:00:00+02:00'
 draft: false
 slug: migration-sap-bo-2025
 tags: ["sap", "businessobjects", "bo", "business-intelligence", "bi", "migration", "architecture", "securite", "database", "java", "ldaps", "windows-server", "tomcat", "mongodb", "odbc", "powershell"]
-cover: "images/migration-sap-bo-2025.svg"
-link: "https://www.sap.com/france/products/data-cloud/bi-platform.html"
-status: "completed" # Options: completed, in_progress, planning
-mermaid: true # charts
+featureimage: "images/migration-sap-bo-2025.svg"
 ---
 
 ## Contexte
@@ -76,11 +72,11 @@ Les pages de connexion du BI launch pad, d'OpenDocument et de la CMC proposent d
 
 Le point de départ était un constat simple : le pilote ODBC MongoDB parle le **protocole MySQL** et ne peut donc pas dialoguer directement avec une base MongoDB. La solution a consisté à intercaler le **BI Connector**, un relais qui se présente comme un serveur MySQL 5.7 et traduit le SQL en requêtes MongoDB.
 
-```mermaid
+{{< mermaid >}}
 flowchart LR
     A[SAP BusinessObjects BI 2025] -->|DSN ODBC 64 bits| B[Relais mongosqld - BI Connector]
     B -->|protocole MongoDB natif| C[(Base MongoDB 4.4)]
-```
+{{< /mermaid >}}
 
 J'ai procédé par couches, en validant chacune avant de passer à la suivante : connexion avec le compte de service via MongoSH et liste des collections, configuration de `mongosqld` (écoute locale, authentification, échantillonnage du schéma) puis installation en **service Windows** à démarrage automatique avec relance en cas d'échec, et enfin création du DSN 64 bits pointant vers le relais (localhost).
 
